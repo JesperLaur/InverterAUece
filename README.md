@@ -15,3 +15,11 @@ The kicad files represent the board schematics and the board pcb layouts
 * there have been made few changes post production, but none that change functionality.
 
 ## 3D files for the 3d printed enclosures and the cooling adapter
+enclosures have been made for 
+* lcl filter
+  * seperate box for inductors
+* DC link filter w. measurements
+  * Seperate enclosure for DC link capacitor
+* Inverter
+* Inverter cooling TMS interface
+  
